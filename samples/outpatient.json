@@ -1,0 +1,26 @@
+{
+  "patient": {
+    "name": "최0호",
+    "sex": "F",
+    "age": 59
+  },
+  "primaryDiagnosis": "Gout",
+  "finalDiagnosis": "Gout",
+  "symptoms": [
+    "엄지발가락의 1st MTP joint 통증"
+  ],
+  "physicalExamPositive": [
+    "1st MTP joint swelling",
+    "압통"
+  ],
+  "riskFactors": [
+    "고요산혈증"
+  ],
+  "history": [
+    "반복적인 급성 관절염 병력"
+  ],
+  "differentialDiagnoses": [
+    "Pseudogout",
+    "Rheumatic arthritis"
+  ]
+}

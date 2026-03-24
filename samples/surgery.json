@@ -1,0 +1,23 @@
+{
+  "patient": {
+    "name": "진○하",
+    "sex": "F",
+    "age": 45
+  },
+  "finalDiagnosis": "Left breast lobular carcinoma in situ, postmastectomy status",
+  "surgeryName": "Left total mastectomy (nipple sparing mastectomy)",
+  "surgeryPurposeOrPrecautions": [
+    "과거 우측 유방암 수술 병력이 있는 환자로, 좌측 LCIS에 대해 예방적·치료적 절제를 목적으로 수술을 시행함.",
+    "LCIS는 침윤암은 아니나 양측 유방암 병력으로 향후 침윤암 발생 위험을 고려함.",
+    "Nipple involvement 가능성을 평가하며 종양학적 안전성을 최우선으로 고려함."
+  ],
+  "professorTeaching": [
+    "LCIS는 전암 병변의 성격이 강해 수술 적응증 판단이 환자 병력에 따라 달라진다고 설명하심.",
+    "양측 유방암 병력이 있는 경우 예방적 절제의 의미가 커질 수 있음을 강조하심."
+  ],
+  "studentReflection": [
+    "같은 유방암이라도 병리 아형에 따라 치료 전략이 크게 달라짐을 배움.",
+    "과거 병력이 현재 수술 결정에 중요한 영향을 미친다는 점이 인상적이었음.",
+    "암의 생물학적 특성과 환자 개별 위험도를 함께 고려하는 외과적 판단을 이해함."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "patient": {
+    "name": "최0식",
+    "sex": "M",
+    "age": 46
+  },
+  "procedureName": "US guided Injection of TOC",
+  "procedureIndicationsAll": [
+    "RA의 조기진단",
+    "염증성 관절염의 감별진단",
+    "관절 부종이 없는 환자의 구조적 변화 감지",
+    "시술 유도",
+    "질병 활성도 평가"
+  ],
+  "procedureIndicationsForPatient": [
+    "US guided Injection of TOC"
+  ],
+  "procedureContraindications": [
+    "절대적 금기증은 없음."
+  ],
+  "procedureComplications": [
+    "없음."
+  ]
+}
